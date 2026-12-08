@@ -1,12 +1,26 @@
+# VS Code settings
 .vscode/
 **/.vscode/
 
+# Build folders
 .dist/
 **/.dist/
 
+# Temporary Word files
 ~$*
 
-**/client_udp
-**/server_udp
+# Compiled executables (Linux / no extension)
 **/client_tcp
 **/server_tcp
+**/client_udp
+**/server_udp
+**/CLIENT
+**/SERVER
+
+# Windows executables
+*.exe
+*.out
+
+# Object files
+*.o
+*.obj
