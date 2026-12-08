@@ -1,0 +1,12 @@
+.vscode/
+**/.vscode/
+
+.dist/
+**/.dist/
+
+~$*
+
+**/client_udp
+**/server_udp
+**/client_tcp
+**/server_tcp

@@ -1,0 +1,4 @@
+Hello! This is a TCP file transfer practical.
+We are transferring data from client to server.
+TCP provides reliable data transmission.
+Computer Networks Lab
