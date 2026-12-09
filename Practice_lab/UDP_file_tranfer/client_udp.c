@@ -6,7 +6,7 @@
 // 2. Configure server IP address and port.
 // 3. Open the input file.
 // 4. Read file data in chunks.
-// 5. Send each chunk using sendto().
+// 5. Send each chunk using sendto().n
 // 6. Send "END" to indicate file completion.
 // 7. Close file and socket.
 // Server:
@@ -26,7 +26,7 @@
 // 4. IF file cannot be opened:
 //       Display "File not found".
 //       STOP.
-// 5. REPEAT:
+// 5. REPEAT:b
 //       Read a chunk of data from the file.
 
 //       IF data is available:

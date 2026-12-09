@@ -3,6 +3,23 @@
 #include <unistd.h>
 #include <arpa/inet.h>
 
+// if (data[i] == '1')
+// {
+//     count++;
+
+//     if (count == 5)
+//     {
+//         stuffedData[j++] = '0';
+//         count = 0;
+//     }
+// }
+// else
+// {
+//     count = 0;
+// }
+// strcpy(frame, "01111110");
+// strcat(frame, stuffedData);
+// strcat(frame, "01111110");
 int main()
 {
     int clientSocket;

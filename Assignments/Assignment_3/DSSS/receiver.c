@@ -3,7 +3,25 @@
 #include <unistd.h>
 #include <arpa/inet.h>
 
-int main()
+// for (int i = 0; i + pn_size <= n; i += pn_size)
+// {
+//     int ones = 0;
+
+//     for (int j = 0; j < pn_size; j++)
+//     {
+//         int chip = spread[i + j] - '0';
+//         int decoded = chip ^ pn[j];
+
+//         if (decoded == 1)
+//             ones++;
+//     }
+
+//     int bit = (ones > 5) ? 1 : 0;
+//     data[data_index++] = bit + '0';
+// }
+
+// data[data_index] = '\0';
+// int main()
 {
     int sock;
     struct sockaddr_in receiver, sender;

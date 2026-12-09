@@ -3,6 +3,18 @@
 #include <unistd.h>
 #include <arpa/inet.h>
 
+
+//
+// CLIENT
+// count = strlen(data) + 1;
+// send(clientSocket, &count, sizeof(count), 0);
+// send(clientSocket, data, strlen(data), 0);
+
+// // SERVER
+// recv(clientSocket, &count, sizeof(count), 0);
+// dataLength = count - 1;
+// recv(clientSocket, buffer, dataLength, 0);
+// buffer[dataLength] = '\0';
 int main()
 {
     int clientSocket;

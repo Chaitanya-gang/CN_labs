@@ -3,6 +3,23 @@
 #include <unistd.h>
 #include <arpa/inet.h>
 
+
+// Expected output:
+// Client
+// Client socket created
+// Connected to server
+// Enter data: HELLO
+// Frame sent:
+// [6][HELLO]
+
+// Server
+// Server socket created
+// Socket bind successfulg
+// Server waiting for client...
+// Client connected
+// Byte Count = 6
+// Received Data = HELLO
+
 int main()
 {
     int serverSocket, clientSocket;

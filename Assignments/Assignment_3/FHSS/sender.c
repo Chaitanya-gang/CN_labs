@@ -3,6 +3,30 @@
 #include <arpa/inet.h>
 #include <unistd.h>
 
+
+
+// int frequencies[8] = {200, 300, 400, 500, 600, 700, 800, 900};
+// int hop = 0;
+
+// for (int i = 0; i < len; i += 3)
+// {
+//     struct Packet p;
+
+//     p.seq = seq++;
+//     p.freq = frequencies[hop];
+
+//     hop = (hop + 1) % 8;
+
+//     for (int j = 0; j < 3; j++)
+//     {
+//         if (i + j < len)
+//             p.data[j] = message[i + j];
+//         else
+//             p.data[j] = '0';
+//     }
+
+//     p.data[3] = '\0';
+// }
 #define PORT 8080
 
 struct Packet

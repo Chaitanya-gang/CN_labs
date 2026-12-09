@@ -2,7 +2,7 @@
 // 1. Create UDP socket.
 // 2. Set server IP address and port number.
 // 3. Bind socket to the specified port.
-// 4. Open received.txt in binary write mode.
+// 4. Open received.txt in binary write mode.v
 // 5. REPEAT:
 //       Receive data from client using recvfrom().
 

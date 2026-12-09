@@ -3,6 +3,18 @@
 #include <unistd.h>
 #include <arpa/inet.h>
 
+// //if (data[i] == FLAG || data[i] == ESC)
+//     stuffedData[j++] = ESC;
+
+// stuffedData[j++] = data[i];
+
+
+// frame[0] = FLAG;
+// strcpy(&frame[1], stuffedData);
+// frame[strlen(stuffedData) + 1] = FLAG;
+// frame[strlen(stuffedData) + 2] = '\0';
+
+
 #define FLAG '$'
 #define ESC '/'
 
@@ -14,7 +26,7 @@ int main()
     char stuffedData[2048];
     char frame[2048];
 
-    // Create client socket
+    // Create client socketv
     clientSocket = socket(AF_INET, SOCK_STREAM, 0);
 
     if (clientSocket < 0)

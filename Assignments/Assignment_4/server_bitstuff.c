@@ -3,13 +3,45 @@
 #include <unistd.h>
 #include <arpa/inet.h>
 
+
+// for (int i = 8; i < length - 8; i++)
+// {
+//     data[dataIndex++] = frame[i];
+// }
+
+// //char originalData[2048];
+
+// int j = 0;
+// int count = 0;
+
+// for (int i = 0; data[i] != '\0'; i++)
+// {
+//     originalData[j++] = data[i];
+
+//     if (data[i] == '1')
+//     {
+//         count++;
+
+//         if (count == 5)
+//         {
+//             i++;
+//             count = 0;
+//         }
+//     }
+//     else
+//     {
+//         count = 0;
+//     }
+// }
+// originalData[j] = '\0';
+
 int main()
 {
     int serverSocket, clientSocket;
     char frame[2048];
     char data[2048];
 
-    // Create socket
+    // Crevate socket
     serverSocket = socket(AF_INET, SOCK_STREAM, 0);
 
     if (serverSocket < 0)

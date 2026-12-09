@@ -6,6 +6,38 @@
 #define FLAG '$'
 #define ESC '/'
 
+// for (int i = 1; i < length - 1; i++)
+//     data[j++] = frame[i];
+
+// if (data[i] == ESC)
+// {
+//     i++;
+//     originalData[j++] = data[i];
+// }
+// else
+// {
+//     originalData[j++] = data[i];
+// }
+
+
+// Expected output:
+// Client
+// Original Data : A$B/C
+// Stuffed Data  : A/$B//C
+// Frame Sent    : $A/$B//C$
+
+
+
+
+// Server
+// Received Frame:
+// $A/$B//C$
+
+// After Removing Flags:
+// A/$B//C
+
+// After Byte Destuffing:
+// A$B/C
 int main()
 {
     int serverSocket, clientSocket;

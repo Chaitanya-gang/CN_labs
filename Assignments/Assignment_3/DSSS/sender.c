@@ -3,6 +3,20 @@
 #include <unistd.h>
 #include <arpa/inet.h>
 
+// int k = 0;
+
+// for (int i = 0; i < strlen(data); i++)
+// {
+//     int bit = data[i] - '0';
+
+//     for (int j = 0; j < pn_size; j++)
+//     {
+//         spread[k++] = (bit ^ pn[j]) + '0';
+//     }
+// }
+
+// spread[k] = '\0';
+
 int main()
 {
     int sock;
@@ -15,7 +29,7 @@ int main()
     int pn[] = {1, 0, 1, 1, 0, 1, 1, 1, 0, 0, 0};
     int pn_size = 11;
 
-    // Create UDP socket
+    // Create UDP socketh
     sock = socket(AF_INET, SOCK_DGRAM, 0);
 
     if (sock < 0)
